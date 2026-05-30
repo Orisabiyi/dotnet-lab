@@ -1,0 +1,14 @@
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/bin/Debug/net10.0/loan-eligibility-checker
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/bin/Debug/net10.0/loan-eligibility-checker.deps.json
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/bin/Debug/net10.0/loan-eligibility-checker.runtimeconfig.json
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/bin/Debug/net10.0/loan-eligibility-checker.dll
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/bin/Debug/net10.0/loan-eligibility-checker.pdb
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.AssemblyInfoInputs.cache
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.AssemblyInfo.cs
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.csproj.CoreCompileInputs.cache
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.dll
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/refint/loan-eligibility-checker.dll
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.pdb
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/loan-eligibility-checker.genruntimeconfig.cache
+/Users/apple/repo/dotnet-lab/loan-eligibility-checker/obj/Debug/net10.0/ref/loan-eligibility-checker.dll

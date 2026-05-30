@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("loan-eligibility-checker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72f5c9737d9cada2f33bddd85ee54d077a7a0aad")]
 [assembly: System.Reflection.AssemblyProductAttribute("loan-eligibility-checker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("loan-eligibility-checker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
