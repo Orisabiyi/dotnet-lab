@@ -1,7 +1,10 @@
 ﻿Console.WriteLine("=== QuickLoan Eligibility Checker V1 ===");
 
-Console.Write("Enter your name: ");
+Console.Write("Enter your full name: ");
 string applicantName = Console.ReadLine()!;
+
+Console.Write("Enter your age: ");
+int age = int.Parse(Console.ReadLine()!);
 
 Console.Write("Enter your credit score: ");
 int creditScore = int.Parse(Console.ReadLine()!);
